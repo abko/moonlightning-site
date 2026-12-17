@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://abko.github.io/moonlightning-site/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/moonlightning-site/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/moonlightning-site/nl/"/>
+    <image:image><image:loc>https://abko.github.io/moonlightning-site/img/moonlightning-iphone-ipad-mac-watch.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/moonlightning-site/img/moonlightning-ring.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/moonlightning-site/img/moonlightning-cube.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/moonlightning-site/img/moonlightning-presets-palettes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/moonlightning-site/img/moonlightning-effects.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/moonlightning-site/img/moonlightning-mac.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/moonlightning-site/img/moonlightning-apple-watch.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/moonlightning-site/img/og-en.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abko.github.io/moonlightning-site/nl/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/moonlightning-site/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/moonlightning-site/nl/"/>
+    <image:image><image:loc>https://abko.github.io/moonlightning-site/img/og-nl.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://abko.github.io/moonlightning-site/support/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://abko.github.io/moonlightning-site/privacy/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+</urlset>

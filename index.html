@@ -3,86 +3,217 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="MoonLightning: a simple, Apple-like remote for MoonLight LED controllers on iPhone, iPad, Mac and Apple Watch. Power, brightness, effects, palettes and presets.">
+<title>MoonLightning – a remote for MoonLight LEDs on iPhone, iPad, Mac and Apple Watch</title>
+<meta name="description" content="MoonLightning is a simple, free remote for MoonLight LED controllers: switch your lights, set their brightness and pick effects, palettes and presets on iPhone, iPad, Mac and Apple Watch, with a live view of your LEDs.">
 <link rel="canonical" href="https://abko.github.io/moonlightning-site/">
 <link rel="alternate" hreflang="en" href="https://abko.github.io/moonlightning-site/">
 <link rel="alternate" hreflang="nl" href="https://abko.github.io/moonlightning-site/nl/">
-<title>MoonLightning – a remote for MoonLight</title>
+<link rel="alternate" hreflang="x-default" href="https://abko.github.io/moonlightning-site/">
+<meta name="theme-color" content="#0e0b1f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:site_name" content="MoonLightning">
+<meta property="og:title" content="MoonLightning – a remote for your MoonLight lights">
+<meta property="og:description" content="Power, brightness, effects, palettes and presets for your MoonLight lights, on iPhone, iPad, Mac and Apple Watch.">
+<meta property="og:url" content="https://abko.github.io/moonlightning-site/">
+<meta property="og:image" content="https://abko.github.io/moonlightning-site/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MoonLightning on iPhone and Apple Watch: a ring of LEDs in rainbow colours">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abko.github.io/moonlightning-site/img/og-en.jpg">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0e0b1f">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="MoonLightning">
-<meta property="og:title" content="MoonLightning – a remote for MoonLight">
-<meta property="og:description" content="Power, brightness, effects, palettes and presets for your MoonLight lights, on iPhone, iPad, Mac and Apple Watch.">
-<meta property="og:url" content="https://abko.github.io/moonlightning-site/">
-<meta property="og:image" content="https://abko.github.io/moonlightning-site/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://abko.github.io/moonlightning-site/#website",
+      "name": "MoonLightning",
+      "url": "https://abko.github.io/moonlightning-site/",
+      "inLanguage": ["en", "nl"]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://abko.github.io/moonlightning-site/#app",
+      "name": "MoonLightning",
+      "description": "A simple remote for MoonLight LED controllers on iPhone, iPad, Mac and Apple Watch: switch lights, set brightness, and pick effects, palettes and presets, with a live view of the LEDs.",
+      "operatingSystem": "iOS 27, iPadOS 27, macOS 27, watchOS 27",
+      "applicationCategory": "UtilitiesApplication",
+      "inLanguage": "en",
+      "url": "https://abko.github.io/moonlightning-site/",
+      "image": "https://abko.github.io/moonlightning-site/icon.png",
+      "keywords": "MoonLight, LED, ESP32, LED strip, LED ring, LED matrix, LED cube, effects, palettes, presets, remote",
+      "featureList": [
+        "Finds MoonLight lights on your Wi-Fi by itself",
+        "Live view of your LEDs, shaped as they are: ring, panel, strip or 3D cube",
+        "Power and brightness",
+        "Every MoonLight effect, palettes and presets",
+        "Widgets and a Control Center toggle",
+        "Mac app with a Light menu and a menu bar panel",
+        "Apple Watch app with the Digital Crown for brightness",
+        "Shortcuts and Siri"
+      ],
+      "screenshot": [
+        { "@type": "ImageObject", "url": "https://abko.github.io/moonlightning-site/img/moonlightning-iphone-ipad-mac-watch.jpg", "caption": "MoonLightning on iPhone, iPad, Mac and Apple Watch" },
+        { "@type": "ImageObject", "url": "https://abko.github.io/moonlightning-site/img/moonlightning-ring.jpg", "caption": "A ring of LEDs, live" },
+        { "@type": "ImageObject", "url": "https://abko.github.io/moonlightning-site/img/moonlightning-cube.jpg", "caption": "A cube of LEDs in 3D" },
+        { "@type": "ImageObject", "url": "https://abko.github.io/moonlightning-site/img/moonlightning-presets-palettes.jpg", "caption": "Effect, presets and palettes" },
+        { "@type": "ImageObject", "url": "https://abko.github.io/moonlightning-site/img/moonlightning-mac.jpg", "caption": "MoonLightning on the Mac" },
+        { "@type": "ImageObject", "url": "https://abko.github.io/moonlightning-site/img/moonlightning-apple-watch.jpg", "caption": "MoonLightning on Apple Watch" }
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "author": { "@type": "Person", "name": "Abko Wijma" },
+      "isPartOf": { "@id": "https://abko.github.io/moonlightning-site/#website" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is MoonLightning free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. MoonLightning is free, with no ads, account or in-app purchases." } },
+        { "@type": "Question", "name": "Which lights does it work with?",
+          "acceptedAnswer": { "@type": "Answer", "text": "With LED controllers that run MoonLight 7.1 or later, open-source software by MoonModules for ESP32 boards and computers. Presets need MoonLight 8." } },
+        { "@type": "Question", "name": "Which devices do I need?",
+          "acceptedAnswer": { "@type": "Answer", "text": "An iPhone or iPad with iOS 27, a Mac with macOS 27, or an Apple Watch with watchOS 27, on the same Wi-Fi as your light." } },
+        { "@type": "Question", "name": "MoonLightning doesn't find my light. What now?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Put your device on the same Wi-Fi as the light and allow MoonLightning to use the local network. You can always add a light by its address." } },
+        { "@type": "Question", "name": "Does MoonLightning slow my light down?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Hardly. It follows a light over MoonLight's own live connection, which costs the light far less than reading its settings, and only while you look." } },
+        { "@type": "Question", "name": "Can I try it without a light?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes: the app has a built-in demo light that behaves like a real one." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="home">
 <main>
 <header>
-  <img src="icon.png" alt="">
-  <p class="name">MoonLightning</p>
+  <img src="icon.png" alt="The MoonLightning app icon" width="56" height="56">
+  <div><p class="name">MoonLightning</p><p>iPhone · iPad · Mac · Apple Watch</p></div>
 </header>
-<nav class="lang"><a href="nl/" hreflang="nl">Nederlands</a> · <a href="support/">Help</a> · <a href="privacy/">Privacy</a></nav>
+<nav class="lang" aria-label="Language"><strong>English</strong> · <a href="nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="support/">Help</a> · <a href="privacy/">Privacy</a></nav>
 
 <h1>A remote for your MoonLight lights</h1>
-<p class="lead">MoonLightning switches your <a href="https://github.com/MoonModules/MoonLight">MoonLight</a> LED controllers on and off, sets their brightness, and picks effects, palettes and presets, on iPhone, iPad, Mac and Apple Watch. Simple, quick and made to feel at home on Apple devices.</p>
-<p class="soon">Coming soon to the App Store · free</p>
+<p class="lead">MoonLightning switches your <a href="https://github.com/MoonModules/MoonLight">MoonLight</a> LED controllers on and off, sets their brightness and picks effects, palettes and presets, on iPhone, iPad, Mac and Apple Watch. You see your own LEDs live, shaped as they are. Simple, quick and made to feel at home on Apple devices.</p>
 
-<section class="feature">
-  <div>
-    <h2>Your light, as it is</h2>
-    <p>The screen shows your own LEDs live, each where it sits: a ring as a ring, a panel as a panel. Tap the power button, slide the brightness, done.</p>
-  </div>
-  <figure><img src="img/moonlightning-ring.jpg" alt="A ring of LEDs in rainbow colours with the power button in its middle and a brightness bar below" loading="lazy"><figcaption>A ring, live</figcaption></figure>
+<figure class="hero"><img src="img/moonlightning-iphone-ipad-mac-watch.jpg" alt="MoonLightning on a Mac, an iPad, an iPhone and an Apple Watch, each showing a ring of LEDs in rainbow colours" width="1800" height="1000"></figure>
+
+<section class="soon" aria-labelledby="download">
+  <h2 id="download">Coming soon to the App Store</h2>
+  <p>Free, for iPhone and iPad with iOS 27, Mac with macOS 27 and Apple Watch with watchOS 27. One download for all of them.</p>
 </section>
 
-<section class="feature flip">
+<section class="feature" aria-labelledby="live">
   <div>
-    <h2>Cubes in 3D</h2>
-    <p>A cube turns as you drag it, so you can see every LED from every side.</p>
+    <h2 id="live">Your light, as it is</h2>
+    <p>The screen shows your own LEDs live, each where it sits: a ring as a ring, a panel as a panel, a strip as a strip. Tap the power button, slide the brightness, done.</p>
+    <p>A light that can't be reached turns grey and says why, and picks up again as soon as it answers.</p>
   </div>
-  <figure><img src="img/moonlightning-cube.jpg" alt="A cube of LEDs drawn in 3D" loading="lazy"><figcaption>A cube, in 3D</figcaption></figure>
+  <figure><img src="img/moonlightning-ring.jpg" alt="A ring of LEDs in rainbow colours with the power button in its middle and a brightness bar below" width="439" height="954" loading="lazy"><figcaption>A ring, live</figcaption></figure>
 </section>
 
-<section class="feature">
+<section class="feature flip" aria-labelledby="cube">
   <div>
-    <h2>Effects, palettes and presets</h2>
-    <p>Every MoonLight effect, grouped and searchable, with your favourites and recent ones one tap away. Pick a palette, or apply a look you saved on the light as a preset.</p>
+    <h2 id="cube">Cubes in 3D</h2>
+    <p>A cube turns as you drag it, so you see every LED from every side.</p>
   </div>
-  <figure><img src="img/moonlightning-presets-palettes.jpg" alt="The effect card, a row of presets and a row of colour palettes" loading="lazy"><figcaption>Effect, presets and palettes</figcaption></figure>
+  <figure><img src="img/moonlightning-cube.jpg" alt="A cube of LEDs drawn in 3D, in rainbow colours" width="439" height="954" loading="lazy"><figcaption>A cube, in 3D</figcaption></figure>
 </section>
 
-<section class="feature flip">
+<section class="feature" aria-labelledby="looks">
   <div>
-    <h2>Everywhere you are</h2>
+    <h2 id="looks">Effects, palettes and presets</h2>
     <ul>
-      <li>The list switches a light with one tap, as in the Home app.</li>
-      <li>Widgets and a Control Center toggle on iPhone, iPad and Mac.</li>
-      <li>On the Mac a Light menu and a menu bar panel.</li>
-      <li>An Apple Watch app with the Digital Crown for brightness.</li>
-      <li>Shortcuts and Siri: switch, dim, change the effect.</li>
+      <li>Every MoonLight effect, grouped and searchable, with your favourites and recent ones one tap away.</li>
+      <li>Each effect's own settings, such as speed and intensity.</li>
+      <li>All of the light's palettes, shown in their colours.</li>
+      <li>Presets: apply a look you saved on the light with one tap (MoonLight 8).</li>
     </ul>
   </div>
-  <figure><img src="img/moonlightning-effects.jpg" alt="The list of effects, searchable" loading="lazy"><figcaption>Every effect</figcaption></figure>
+  <figure><img src="img/moonlightning-presets-palettes.jpg" alt="The effect card, suggested effects, a row of presets and a row of colour palettes" width="439" height="954" loading="lazy"><figcaption>Effect, presets and palettes</figcaption></figure>
 </section>
 
-<h2>Good to know</h2>
-<ul>
-  <li>Works with MoonLight 7.1 and later; presets need MoonLight 8. MoonLightning finds lights on your Wi-Fi by itself, or you add one by its address.</li>
-  <li>No account, no ads, no tracking: the app talks only to the lights on your own network (<a href="privacy/">privacy</a>).</li>
-  <li>No light at hand? Try the built-in demo light.</li>
-  <li>MoonLightning is made by a fan of MoonLight. MoonLight itself is open-source software by <a href="https://github.com/MoonModules">MoonModules</a>.</li>
-</ul>
+<section class="feature flip" aria-labelledby="effects">
+  <div>
+    <h2 id="effects">Every effect, one search away</h2>
+    <p>All of MoonLight's effects, from Aurora and Plasma to Fire and Star Sky, grouped the way MoonLight groups them. Star the ones you love.</p>
+  </div>
+  <figure><img src="img/moonlightning-effects.jpg" alt="The list of effects, grouped and searchable, with favourites" width="439" height="954" loading="lazy"><figcaption>Every effect</figcaption></figure>
+</section>
+
+<section class="feature wide" aria-labelledby="mac">
+  <div>
+    <h2 id="mac">On the Mac</h2>
+    <p>The same remote in a Mac window, with a <strong>Light</strong> menu and keyboard shortcuts, and a panel in the menu bar to switch a light without opening the app. On a Mac, MoonLightning also finds MoonLight running on a computer.</p>
+  </div>
+  <figure><img src="img/moonlightning-mac.jpg" alt="The MoonLightning window on the Mac: the ring of LEDs on the left, effect, presets and palettes on the right" width="1520" height="1143" loading="lazy"><figcaption>MoonLightning on the Mac</figcaption></figure>
+</section>
+
+<section class="feature" aria-labelledby="watch">
+  <div>
+    <h2 id="watch">On your wrist</h2>
+    <p>Switch a light and turn the Digital Crown for its brightness. Effects and palettes are there too. The watch reaches the light over Wi-Fi, or through your iPhone.</p>
+  </div>
+  <figure><img src="img/moonlightning-apple-watch.jpg" alt="MoonLightning on Apple Watch: the ring of LEDs with the power button, at 20 percent" width="560" height="640" loading="lazy"><figcaption>MoonLightning on Apple Watch</figcaption></figure>
+</section>
+
+<section aria-labelledby="everywhere">
+  <h2 id="everywhere">Everywhere you are</h2>
+  <ul>
+    <li><strong>The list</strong> switches a light with one tap on its picture, as in the Home app.</li>
+    <li><strong>Widgets</strong> and a <strong>Control Center</strong> toggle on iPhone, iPad and Mac.</li>
+    <li><strong>Shortcuts and Siri:</strong> switch a light, set its brightness, change its effect or colours.</li>
+    <li><strong>Light on your lights:</strong> MoonLightning follows a light over MoonLight's own live connection, which costs the light far less than reading its settings, and only while you look.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="how">
+  <h2 id="how">How it works</h2>
+  <ol>
+    <li>Put your iPhone, iPad, Mac or Apple Watch on the same Wi-Fi as your light, and open MoonLightning.</li>
+    <li>It finds MoonLight lights by itself. Or add one by its address with <strong>+ › Add by Address</strong>.</li>
+    <li>Tap a light's picture in the list to switch it, or the rest of the row to open it.</li>
+    <li>Slide the brightness, and pick an effect, a palette or a preset.</li>
+  </ol>
+  <p>No light at hand? Tap <strong>Try the Demo Light</strong> and try every screen.</p>
+</section>
+
+<section aria-labelledby="privacy">
+  <h2 id="privacy">Privacy</h2>
+  <p>No account, no ads, no tracking. MoonLightning talks only to the lights on your own network, and your list of lights stays on your devices. Read the <a href="privacy/">privacy policy</a>.</p>
+</section>
+
+<section aria-labelledby="faq">
+  <h2 id="faq">Frequently asked questions</h2>
+  <dl>
+    <dt>Is MoonLightning free?</dt>
+    <dd>Yes. MoonLightning is free, with no ads, account or in-app purchases.</dd>
+    <dt>Which lights does it work with?</dt>
+    <dd>With LED controllers that run MoonLight 7.1 or later: open-source software by <a href="https://github.com/MoonModules">MoonModules</a> for ESP32 boards and computers, driving strips, rings, panels and cubes. Presets need MoonLight 8.</dd>
+    <dt>Which devices do I need?</dt>
+    <dd>An iPhone or iPad with iOS 27, a Mac with macOS 27, or an Apple Watch with watchOS 27, on the same Wi-Fi as your light. The app is in English.</dd>
+    <dt>MoonLightning doesn't find my light.</dt>
+    <dd>Put your device on the same Wi-Fi as the light and allow MoonLightning to use the local network; guest networks and a VPN often keep devices apart. You can always add a light by its address.</dd>
+    <dt>Does MoonLightning slow my light down?</dt>
+    <dd>Hardly. It follows a light over MoonLight's own live connection, which costs the light far less than reading its settings, and only while you look.</dd>
+    <dt>Who makes MoonLight?</dt>
+    <dd>MoonLight is open-source software by MoonModules. MoonLightning is a separate app, made by a fan of MoonLight.</dd>
+  </dl>
+  <p>Another question? See the <a href="support/">help page</a>.</p>
+</section>
 
 <div class="kofi">
   <p><strong>Enjoy MoonLightning?</strong> The app is free. If you'd like to say thanks, you can buy me a coffee.</p>
   <a class="button" href="https://ko-fi.com/appwinkel" rel="noopener">☕ Support on Ko-fi</a>
 </div>
 
-<footer>© 2026 Abko Wijma · <a href="support/">Help</a> · <a href="privacy/">Privacy</a> · <a href="nl/">Nederlands</a></footer>
+<footer>© 2026 Abko Wijma · <a href="support/">Help</a> · <a href="privacy/">Privacy</a> · <a href="nl/" hreflang="nl">Nederlands</a></footer>
 </main>
 </body>
 </html>

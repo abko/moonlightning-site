@@ -3,87 +3,191 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="MoonLightning: een eenvoudige afstandsbediening voor MoonLight-ledcontrollers op iPhone, iPad, Mac en Apple Watch. Aan/uit, helderheid, effecten, paletten en presets.">
+<title>MoonLightning – bediening voor MoonLight-leds op iPhone, iPad, Mac en Apple Watch</title>
+<meta name="description" content="MoonLightning is een eenvoudige, gratis afstandsbediening voor MoonLight-ledcontrollers: zet je lampen aan en uit, regel de helderheid en kies effecten, paletten en presets op iPhone, iPad, Mac en Apple Watch, met je leds live in beeld.">
 <link rel="canonical" href="https://abko.github.io/moonlightning-site/nl/">
 <link rel="alternate" hreflang="en" href="https://abko.github.io/moonlightning-site/">
 <link rel="alternate" hreflang="nl" href="https://abko.github.io/moonlightning-site/nl/">
-<title>MoonLightning – afstandsbediening voor MoonLight</title>
+<link rel="alternate" hreflang="x-default" href="https://abko.github.io/moonlightning-site/">
+<meta name="theme-color" content="#0e0b1f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="MoonLightning">
+<meta property="og:title" content="MoonLightning – bediening voor je MoonLight-lampen">
+<meta property="og:description" content="Aan/uit, helderheid, effecten, paletten en presets voor je MoonLight-lampen, op iPhone, iPad, Mac en Apple Watch.">
+<meta property="og:url" content="https://abko.github.io/moonlightning-site/nl/">
+<meta property="og:image" content="https://abko.github.io/moonlightning-site/img/og-nl.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MoonLightning op iPhone en Apple Watch: een ring van leds in regenboogkleuren">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abko.github.io/moonlightning-site/img/og-nl.jpg">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta name="theme-color" content="#0e0b1f">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="MoonLightning">
-<meta property="og:title" content="MoonLightning – afstandsbediening voor MoonLight">
-<meta property="og:description" content="Aan/uit, helderheid, effecten, paletten en presets voor je MoonLight-lampen, op iPhone, iPad, Mac en Apple Watch.">
-<meta property="og:url" content="https://abko.github.io/moonlightning-site/nl/">
-<meta property="og:image" content="https://abko.github.io/moonlightning-site/icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://abko.github.io/moonlightning-site/#app",
+      "name": "MoonLightning",
+      "description": "Een eenvoudige afstandsbediening voor MoonLight-ledcontrollers op iPhone, iPad, Mac en Apple Watch: lampen aan en uit, helderheid, effecten, paletten en presets, met de leds live in beeld.",
+      "operatingSystem": "iOS 27, iPadOS 27, macOS 27, watchOS 27",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://abko.github.io/moonlightning-site/nl/",
+      "image": "https://abko.github.io/moonlightning-site/icon.png",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "author": { "@type": "Person", "name": "Abko Wijma" },
+      "isPartOf": { "@id": "https://abko.github.io/moonlightning-site/#website" }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nl",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is MoonLightning gratis?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ja. MoonLightning is gratis, zonder reclame, account of aankopen in de app." } },
+        { "@type": "Question", "name": "Met welke lampen werkt het?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Met ledcontrollers waarop MoonLight 7.1 of nieuwer draait, open-source software van MoonModules voor ESP32-bordjes en computers. Presets vragen MoonLight 8." } },
+        { "@type": "Question", "name": "Welke apparaten heb ik nodig?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Een iPhone of iPad met iOS 27, een Mac met macOS 27 of een Apple Watch met watchOS 27, op dezelfde wifi als je lamp." } },
+        { "@type": "Question", "name": "MoonLightning vindt mijn lamp niet. Wat nu?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Zet je apparaat op dezelfde wifi als de lamp en geef MoonLightning toegang tot het lokale netwerk. Je kunt een lamp altijd toevoegen met zijn adres." } },
+        { "@type": "Question", "name": "Maakt MoonLightning mijn lamp trager?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nauwelijks. De app volgt een lamp via de eigen live-verbinding van MoonLight, die de lamp veel minder kost dan zijn instellingen lezen, en alleen zolang je kijkt." } },
+        { "@type": "Question", "name": "Kan ik het zonder lamp proberen?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ja: de app heeft een ingebouwde demolamp die zich gedraagt als een echte." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="home">
 <main>
 <header>
-  <img src="../icon.png" alt="">
-  <p class="name">MoonLightning</p>
+  <img src="../icon.png" alt="Het icoon van de app MoonLightning" width="56" height="56">
+  <div><p class="name">MoonLightning</p><p>iPhone · iPad · Mac · Apple Watch</p></div>
 </header>
-<nav class="lang"><a href="../" hreflang="en">English</a> · <a href="../support/#nl">Hulp</a> · <a href="../privacy/#nl">Privacy</a></nav>
+<nav class="lang" aria-label="Taal"><a href="../" hreflang="en" lang="en">English</a> · <strong>Nederlands</strong> · <a href="../support/#nl">Hulp</a> · <a href="../privacy/#nl">Privacy</a></nav>
 
 <h1>Een afstandsbediening voor je MoonLight-lampen</h1>
-<p class="lead">MoonLightning zet je <a href="https://github.com/MoonModules/MoonLight">MoonLight</a>-ledcontrollers aan en uit, regelt de helderheid en kiest effecten, paletten en presets, op iPhone, iPad, Mac en Apple Watch. Eenvoudig, snel en thuis op je Apple-apparaten.</p>
-<p class="soon">Binnenkort in de App Store · gratis</p>
+<p class="lead">MoonLightning zet je <a href="https://github.com/MoonModules/MoonLight">MoonLight</a>-ledcontrollers aan en uit, regelt de helderheid en kiest effecten, paletten en presets, op iPhone, iPad, Mac en Apple Watch. Je ziet je eigen leds live, in hun eigen vorm. Eenvoudig, snel en thuis op je Apple-apparaten.</p>
 
-<section class="feature">
-  <div>
-    <h2>Je lamp zoals hij is</h2>
-    <p>Het scherm toont je eigen leds live, elk op zijn plek: een ring als ring, een paneel als paneel. Tik op de aan/uit-knop, schuif de helderheid, klaar.</p>
-  </div>
-  <figure><img src="../img/moonlightning-ring.jpg" alt="Een ring van leds in regenboogkleuren met de aan/uit-knop in het midden en een helderheidsbalk eronder" loading="lazy"><figcaption>Een ring, live</figcaption></figure>
+<figure class="hero"><img src="../img/moonlightning-iphone-ipad-mac-watch.jpg" alt="MoonLightning op een Mac, een iPad, een iPhone en een Apple Watch, elk met een ring van leds in regenboogkleuren" width="1800" height="1000"></figure>
+
+<section class="soon" aria-labelledby="download">
+  <h2 id="download">Binnenkort in de App Store</h2>
+  <p>Gratis, voor iPhone en iPad met iOS 27, Mac met macOS 27 en Apple Watch met watchOS 27. Eén download voor allemaal. De app is in het Engels.</p>
 </section>
 
-<section class="feature flip">
+<section class="feature" aria-labelledby="live">
   <div>
-    <h2>Kubussen in 3D</h2>
+    <h2 id="live">Je lamp zoals hij is</h2>
+    <p>Het scherm toont je eigen leds live, elk op zijn plek: een ring als ring, een paneel als paneel, een strip als strip. Tik op de aan/uit-knop, schuif de helderheid, klaar.</p>
+    <p>Een lamp die niet antwoordt wordt grijs en zegt waarom, en gaat verder zodra hij weer antwoordt.</p>
+  </div>
+  <figure><img src="../img/moonlightning-ring.jpg" alt="Een ring van leds in regenboogkleuren met de aan/uit-knop in het midden en een helderheidsbalk eronder" width="439" height="954" loading="lazy"><figcaption>Een ring, live</figcaption></figure>
+</section>
+
+<section class="feature flip" aria-labelledby="kubus">
+  <div>
+    <h2 id="kubus">Kubussen in 3D</h2>
     <p>Een kubus draait mee als je hem versleept, zodat je elke led van alle kanten ziet.</p>
   </div>
-  <figure><img src="../img/moonlightning-cube.jpg" alt="Een kubus van leds in 3D" loading="lazy"><figcaption>Een kubus, in 3D</figcaption></figure>
+  <figure><img src="../img/moonlightning-cube.jpg" alt="Een kubus van leds in 3D, in regenboogkleuren" width="439" height="954" loading="lazy"><figcaption>Een kubus, in 3D</figcaption></figure>
 </section>
 
-<section class="feature">
+<section class="feature" aria-labelledby="looks">
   <div>
-    <h2>Effecten, paletten en presets</h2>
-    <p>Alle effecten van MoonLight, in groepen en doorzoekbaar, met je favorieten en recente effecten binnen één tik. Kies een palet, of pas een look toe die je op de lamp als preset hebt bewaard.</p>
-  </div>
-  <figure><img src="../img/moonlightning-presets-palettes.jpg" alt="De effectkaart, een rij presets en een rij kleurpaletten" loading="lazy"><figcaption>Effect, presets en paletten</figcaption></figure>
-</section>
-
-<section class="feature flip">
-  <div>
-    <h2>Overal waar je bent</h2>
+    <h2 id="looks">Effecten, paletten en presets</h2>
     <ul>
-      <li>In de lijst zet je een lamp met één tik aan of uit, zoals in de Woning-app.</li>
-      <li>Widgets en een knop in het bedieningspaneel op iPhone, iPad en Mac.</li>
-      <li>Op de Mac een Light-menu en een paneel in de menubalk.</li>
-      <li>Een Apple Watch-app, met de Digital Crown voor de helderheid.</li>
-      <li>Opdrachten en Siri: aan/uit, dimmen, ander effect.</li>
+      <li>Alle effecten van MoonLight, in groepen en doorzoekbaar, met je favorieten en recente effecten binnen één tik.</li>
+      <li>De eigen instellingen van elk effect, zoals snelheid en intensiteit.</li>
+      <li>Alle paletten van de lamp, in hun kleuren.</li>
+      <li>Presets: pas met één tik een look toe die je op de lamp hebt bewaard (MoonLight 8).</li>
     </ul>
   </div>
-  <figure><img src="../img/moonlightning-effects.jpg" alt="De lijst met effecten, doorzoekbaar" loading="lazy"><figcaption>Alle effecten</figcaption></figure>
+  <figure><img src="../img/moonlightning-presets-palettes.jpg" alt="De effectkaart, voorgestelde effecten, een rij presets en een rij kleurpaletten" width="439" height="954" loading="lazy"><figcaption>Effect, presets en paletten</figcaption></figure>
 </section>
 
-<h2>Goed om te weten</h2>
-<ul>
-  <li>Werkt met MoonLight 7.1 en nieuwer; presets vragen MoonLight 8. MoonLightning vindt lampen op je wifi vanzelf, of je voegt er een toe met zijn adres.</li>
-  <li>Geen account, geen reclame, niets wordt gevolgd: de app praat alleen met de lampen op je eigen netwerk (<a href="../privacy/#nl">privacy</a>).</li>
-  <li>Geen lamp bij de hand? Probeer de ingebouwde demolamp.</li>
-  <li>De app is in het Engels.</li>
-  <li>MoonLightning is gemaakt door een fan van MoonLight. MoonLight zelf is open-source software van <a href="https://github.com/MoonModules">MoonModules</a>.</li>
-</ul>
+<section class="feature flip" aria-labelledby="effecten">
+  <div>
+    <h2 id="effecten">Elk effect, snel gevonden</h2>
+    <p>Alle effecten van MoonLight, van Aurora en Plasma tot Fire en Star Sky, in de groepen van MoonLight zelf. Geef je lievelingseffecten een ster.</p>
+  </div>
+  <figure><img src="../img/moonlightning-effects.jpg" alt="De lijst met effecten, in groepen en doorzoekbaar, met favorieten" width="439" height="954" loading="lazy"><figcaption>Alle effecten</figcaption></figure>
+</section>
+
+<section class="feature wide" aria-labelledby="mac">
+  <div>
+    <h2 id="mac">Op de Mac</h2>
+    <p>Dezelfde bediening in een Mac-venster, met een <strong>Light</strong>-menu en sneltoetsen, en een paneel in de menubalk om een lamp te schakelen zonder de app te openen. Op een Mac vindt MoonLightning ook MoonLight dat op een computer draait.</p>
+  </div>
+  <figure><img src="../img/moonlightning-mac.jpg" alt="Het venster van MoonLightning op de Mac: links de ring van leds, rechts effect, presets en paletten" width="1520" height="1143" loading="lazy"><figcaption>MoonLightning op de Mac</figcaption></figure>
+</section>
+
+<section class="feature" aria-labelledby="watch">
+  <div>
+    <h2 id="watch">Om je pols</h2>
+    <p>Zet een lamp aan of uit en draai aan de Digital Crown voor de helderheid. Effecten en paletten zijn er ook. De watch bereikt de lamp via wifi, of via je iPhone.</p>
+  </div>
+  <figure><img src="../img/moonlightning-apple-watch.jpg" alt="MoonLightning op de Apple Watch: de ring van leds met de aan/uit-knop, op 20 procent" width="560" height="640" loading="lazy"><figcaption>MoonLightning op de Apple Watch</figcaption></figure>
+</section>
+
+<section aria-labelledby="overal">
+  <h2 id="overal">Overal waar je bent</h2>
+  <ul>
+    <li><strong>In de lijst</strong> zet je een lamp met één tik op zijn plaatje aan of uit, zoals in de Woning-app.</li>
+    <li><strong>Widgets</strong> en een knop in het <strong>bedieningspaneel</strong> op iPhone, iPad en Mac.</li>
+    <li><strong>Opdrachten en Siri:</strong> een lamp aan of uit, de helderheid, een ander effect of andere kleuren.</li>
+    <li><strong>Licht voor je lampen:</strong> MoonLightning volgt een lamp via de eigen live-verbinding van MoonLight, die de lamp veel minder kost dan zijn instellingen lezen, en alleen zolang je kijkt.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="zo">
+  <h2 id="zo">Zo werkt het</h2>
+  <ol>
+    <li>Zet je iPhone, iPad, Mac of Apple Watch op dezelfde wifi als je lamp en open MoonLightning.</li>
+    <li>De app vindt MoonLight-lampen vanzelf. Of voeg er een toe met zijn adres via <strong>+ › Add by Address</strong>.</li>
+    <li>Tik in de lijst op het plaatje van een lamp om hem aan of uit te zetten, of op de rest van de rij om hem te openen.</li>
+    <li>Schuif de helderheid en kies een effect, een palet of een preset.</li>
+  </ol>
+  <p>Geen lamp bij de hand? Tik op <strong>Try the Demo Light</strong> en probeer elk scherm.</p>
+</section>
+
+<section aria-labelledby="privacy">
+  <h2 id="privacy">Privacy</h2>
+  <p>Geen account, geen reclame, niets wordt gevolgd. MoonLightning praat alleen met de lampen op je eigen netwerk, en je lijst met lampen blijft op je apparaten. Lees het <a href="../privacy/#nl">privacybeleid</a>.</p>
+</section>
+
+<section aria-labelledby="vragen">
+  <h2 id="vragen">Veelgestelde vragen</h2>
+  <dl>
+    <dt>Is MoonLightning gratis?</dt>
+    <dd>Ja. MoonLightning is gratis, zonder reclame, account of aankopen in de app.</dd>
+    <dt>Met welke lampen werkt het?</dt>
+    <dd>Met ledcontrollers waarop MoonLight 7.1 of nieuwer draait: open-source software van <a href="https://github.com/MoonModules">MoonModules</a> voor ESP32-bordjes en computers, voor strips, ringen, panelen en kubussen. Presets vragen MoonLight 8.</dd>
+    <dt>Welke apparaten heb ik nodig?</dt>
+    <dd>Een iPhone of iPad met iOS 27, een Mac met macOS 27 of een Apple Watch met watchOS 27, op dezelfde wifi als je lamp. De app is in het Engels.</dd>
+    <dt>MoonLightning vindt mijn lamp niet.</dt>
+    <dd>Zet je apparaat op dezelfde wifi als de lamp en geef MoonLightning toegang tot het lokale netwerk; gastnetwerken en een VPN houden apparaten vaak gescheiden. Je kunt een lamp altijd toevoegen met zijn adres.</dd>
+    <dt>Maakt MoonLightning mijn lamp trager?</dt>
+    <dd>Nauwelijks. De app volgt een lamp via de eigen live-verbinding van MoonLight, die de lamp veel minder kost dan zijn instellingen lezen, en alleen zolang je kijkt.</dd>
+    <dt>Wie maakt MoonLight?</dt>
+    <dd>MoonLight is open-source software van MoonModules. MoonLightning is een aparte app, gemaakt door een fan van MoonLight.</dd>
+  </dl>
+  <p>Andere vraag? Kijk op de <a href="../support/#nl">hulppagina</a>.</p>
+</section>
 
 <div class="kofi">
   <p><strong>Blij met MoonLightning?</strong> De app is gratis. Wil je bedanken, dan kun je een kop koffie trakteren.</p>
   <a class="button" href="https://ko-fi.com/appwinkel" rel="noopener">☕ Steun via Ko-fi</a>
 </div>
 
-<footer>© 2026 Abko Wijma · <a href="../support/#nl">Hulp</a> · <a href="../privacy/#nl">Privacy</a> · <a href="../">English</a></footer>
+<footer>© 2026 Abko Wijma · <a href="../support/#nl">Hulp</a> · <a href="../privacy/#nl">Privacy</a> · <a href="../" hreflang="en">English</a></footer>
 </main>
 </body>
 </html>
