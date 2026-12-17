@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MoonLightning – bediening voor MoonLight-leds op iPhone, iPad, Mac en Apple Watch</title>
-<meta name="description" content="MoonLightning is een eenvoudige, gratis afstandsbediening voor MoonLight-ledcontrollers: zet je lampen aan en uit, regel de helderheid en kies effecten, paletten en presets op iPhone, iPad, Mac en Apple Watch, met je leds live in beeld.">
+<meta name="description" content="MoonLightning is een eenvoudige afstandsbediening voor MoonLight-ledcontrollers: zet je lampen aan en uit, regel de helderheid en kies effecten, paletten en presets op iPhone, iPad, Mac en Apple Watch, met je leds live in beeld.">
 <link rel="canonical" href="https://abko.github.io/moonlightning-site/nl/">
 <link rel="alternate" hreflang="en" href="https://abko.github.io/moonlightning-site/">
 <link rel="alternate" hreflang="nl" href="https://abko.github.io/moonlightning-site/nl/">
@@ -24,6 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://abko.github.io/moonlightning-site/img/og-nl.jpg">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../frame.css">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script type="application/ld+json">
@@ -47,8 +48,8 @@
       "@type": "FAQPage",
       "inLanguage": "nl",
       "mainEntity": [
-        { "@type": "Question", "name": "Is MoonLightning gratis?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Ja. MoonLightning is gratis, zonder reclame, account of aankopen in de app." } },
+        { "@type": "Question", "name": "Heeft MoonLightning reclame of een account?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nee. Er is geen reclame, geen account en er zijn geen aankopen in de app." } },
         { "@type": "Question", "name": "Met welke lampen werkt het?",
           "acceptedAnswer": { "@type": "Answer", "text": "Met ledcontrollers waarop MoonLight 7.0 of nieuwer draait, open-source software van MoonModules voor ESP32-bordjes en computers." } },
         { "@type": "Question", "name": "Welke apparaten heb ik nodig?",
@@ -66,13 +67,19 @@
 </script>
 </head>
 <body class="home">
+<!-- shared header: scripts/site.swift --frame -->
+<header class="site-header"><div>
+  <a class="brand" href="../nl/"><img src="../apple-touch-icon.png" alt="Icoon van MoonLightning" width="40" height="40"><span><strong>MoonLightning</strong><small>iPhone · iPad · Mac · Apple Watch</small></span></a>
+  <nav aria-label="Pagina's">
+    <a href="../nl/" aria-current="page">Home</a>
+    <a href="../support/#nl">Hulp</a>
+    <a href="../privacy/#nl">Privacy</a>
+    <a href="../" hreflang="en" lang="en">English</a>
+    <a class="tip" href="https://ko-fi.com/appwinkel" rel="noopener" aria-label="Trakteer op koffie">☕ <span>Trakteer op </span>koffie</a>
+  </nav>
+</div></header>
+<!-- end of shared header -->
 <main>
-<header>
-  <img src="../icon.png" alt="Het icoon van de app MoonLightning" width="56" height="56">
-  <div><p class="name">MoonLightning</p><p>iPhone · iPad · Mac · Apple Watch</p></div>
-</header>
-<nav class="lang" aria-label="Taal"><a href="../" hreflang="en" lang="en">English</a> · <strong>Nederlands</strong> · <a href="../support/#nl">Hulp</a> · <a href="../privacy/#nl">Privacy</a></nav>
-
 <h1>Een afstandsbediening voor je MoonLight-lampen</h1>
 <p class="lead">MoonLightning zet je <a href="https://github.com/MoonModules/MoonLight">MoonLight</a>-ledcontrollers aan en uit, regelt de helderheid en kiest effecten, paletten en presets, op iPhone, iPad, Mac en Apple Watch. Je ziet je eigen leds live, in hun eigen vorm. Eenvoudig, snel en thuis op je Apple-apparaten.</p>
 
@@ -80,7 +87,7 @@
 
 <section class="soon" aria-labelledby="download">
   <h2 id="download">Binnenkort in de App Store</h2>
-  <p>Gratis, voor iPhone en iPad met iOS 27, Mac met macOS 27 en Apple Watch met watchOS 27. Eén download voor allemaal. De app is in het Engels.</p>
+  <p>Voor iPhone en iPad met iOS 27, Mac met macOS 27 en Apple Watch met watchOS 27. Eén download voor allemaal. De app is in het Engels.</p>
 </section>
 
 <section class="feature" aria-labelledby="live">
@@ -166,8 +173,8 @@
 <section aria-labelledby="vragen">
   <h2 id="vragen">Veelgestelde vragen</h2>
   <dl>
-    <dt>Is MoonLightning gratis?</dt>
-    <dd>Ja. MoonLightning is gratis, zonder reclame, account of aankopen in de app.</dd>
+    <dt>Heeft MoonLightning reclame of een account?</dt>
+    <dd>Nee. Er is geen reclame, geen account en er zijn geen aankopen in de app.</dd>
     <dt>Met welke lampen werkt het?</dt>
     <dd>Met ledcontrollers waarop MoonLight 7.0 of nieuwer draait: open-source software van <a href="https://github.com/MoonModules">MoonModules</a> voor ESP32-bordjes en computers, voor strips, ringen, panelen en kubussen.</dd>
     <dt>Welke apparaten heb ik nodig?</dt>
@@ -183,11 +190,19 @@
 </section>
 
 <div class="kofi">
-  <p><strong>Blij met MoonLightning?</strong> De app is gratis. Wil je bedanken, dan kun je een kop koffie trakteren.</p>
+  <p><strong>Blij met MoonLightning?</strong> Wil je bedanken, dan kun je een kop koffie trakteren.</p>
   <a class="button" href="https://ko-fi.com/appwinkel" rel="noopener">☕ Steun via Ko-fi</a>
 </div>
-
-<footer>© 2026 Abko Wijma · <a href="../support/#nl">Hulp</a> · <a href="../privacy/#nl">Privacy</a> · <a href="../" hreflang="en">English</a></footer>
 </main>
+<!-- shared footer: scripts/site.swift --frame -->
+<footer class="site-footer"><div>
+  <h2>Andere apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/chargers-site/" hreflang="nl"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="Icoon van Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>Zie live welke laadpaal vrij is, met de prijs per kWh.</span></a></li>
+    <li><a href="https://abko.github.io/wristrider-site/nl/" hreflang="nl"><img src="https://abko.github.io/wristrider-site/apple-touch-icon.png" alt="Icoon van Wrist Rider" width="44" height="44" loading="lazy"><span><strong>Wrist Rider</strong>Je GPX-route op je pols tijdens het mountainbiken.</span></a></li>
+  </ul>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<!-- end of shared footer -->
 </body>
 </html>

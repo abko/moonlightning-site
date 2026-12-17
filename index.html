@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MoonLightning – a remote for MoonLight LEDs on iPhone, iPad, Mac and Apple Watch</title>
-<meta name="description" content="MoonLightning is a simple, free remote for MoonLight LED controllers: switch your lights, set their brightness and pick effects, palettes and presets on iPhone, iPad, Mac and Apple Watch, with a live view of your LEDs.">
+<meta name="description" content="MoonLightning is a simple remote for MoonLight LED controllers: switch your lights, set their brightness and pick effects, palettes and presets on iPhone, iPad, Mac and Apple Watch, with a live view of your LEDs.">
 <link rel="canonical" href="https://abko.github.io/moonlightning-site/">
 <link rel="alternate" hreflang="en" href="https://abko.github.io/moonlightning-site/">
 <link rel="alternate" hreflang="nl" href="https://abko.github.io/moonlightning-site/nl/">
@@ -24,6 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://abko.github.io/moonlightning-site/img/og-en.jpg">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="frame.css">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script type="application/ld+json">
@@ -73,8 +74,8 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is MoonLightning free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. MoonLightning is free, with no ads, account or in-app purchases." } },
+        { "@type": "Question", "name": "Does MoonLightning have ads or an account?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. There are no ads, no account and no in-app purchases." } },
         { "@type": "Question", "name": "Which lights does it work with?",
           "acceptedAnswer": { "@type": "Answer", "text": "With LED controllers that run MoonLight 7.0 or later, open-source software by MoonModules for ESP32 boards and computers." } },
         { "@type": "Question", "name": "Which devices do I need?",
@@ -92,13 +93,19 @@
 </script>
 </head>
 <body class="home">
+<!-- shared header: scripts/site.swift --frame -->
+<header class="site-header"><div>
+  <a class="brand" href="./"><img src="apple-touch-icon.png" alt="App icon of MoonLightning" width="40" height="40"><span><strong>MoonLightning</strong><small>iPhone · iPad · Mac · Apple Watch</small></span></a>
+  <nav aria-label="Pages">
+    <a href="./" aria-current="page">Home</a>
+    <a href="support/">Help</a>
+    <a href="privacy/">Privacy</a>
+    <a href="nl/" hreflang="nl" lang="nl">Nederlands</a>
+    <a class="tip" href="https://ko-fi.com/appwinkel" rel="noopener" aria-label="Buy me a coffee">☕ <span>Buy me a </span>coffee</a>
+  </nav>
+</div></header>
+<!-- end of shared header -->
 <main>
-<header>
-  <img src="icon.png" alt="The MoonLightning app icon" width="56" height="56">
-  <div><p class="name">MoonLightning</p><p>iPhone · iPad · Mac · Apple Watch</p></div>
-</header>
-<nav class="lang" aria-label="Language"><strong>English</strong> · <a href="nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="support/">Help</a> · <a href="privacy/">Privacy</a></nav>
-
 <h1>A remote for your MoonLight lights</h1>
 <p class="lead">MoonLightning switches your <a href="https://github.com/MoonModules/MoonLight">MoonLight</a> LED controllers on and off, sets their brightness and picks effects, palettes and presets, on iPhone, iPad, Mac and Apple Watch. You see your own LEDs live, shaped as they are. Simple, quick and made to feel at home on Apple devices.</p>
 
@@ -106,7 +113,7 @@
 
 <section class="soon" aria-labelledby="download">
   <h2 id="download">Coming soon to the App Store</h2>
-  <p>Free, for iPhone and iPad with iOS 27, Mac with macOS 27 and Apple Watch with watchOS 27. One download for all of them.</p>
+  <p>For iPhone and iPad with iOS 27, Mac with macOS 27 and Apple Watch with watchOS 27. One download for all of them.</p>
 </section>
 
 <section class="feature" aria-labelledby="live">
@@ -192,8 +199,8 @@
 <section aria-labelledby="faq">
   <h2 id="faq">Frequently asked questions</h2>
   <dl>
-    <dt>Is MoonLightning free?</dt>
-    <dd>Yes. MoonLightning is free, with no ads, account or in-app purchases.</dd>
+    <dt>Does MoonLightning have ads or an account?</dt>
+    <dd>No. There are no ads, no account and no in-app purchases.</dd>
     <dt>Which lights does it work with?</dt>
     <dd>With LED controllers that run MoonLight 7.0 or later: open-source software by <a href="https://github.com/MoonModules">MoonModules</a> for ESP32 boards and computers, driving strips, rings, panels and cubes.</dd>
     <dt>Which devices do I need?</dt>
@@ -209,11 +216,19 @@
 </section>
 
 <div class="kofi">
-  <p><strong>Enjoy MoonLightning?</strong> The app is free. If you'd like to say thanks, you can buy me a coffee.</p>
+  <p><strong>Enjoy MoonLightning?</strong> If you'd like to say thanks, you can buy me a coffee.</p>
   <a class="button" href="https://ko-fi.com/appwinkel" rel="noopener">☕ Support on Ko-fi</a>
 </div>
-
-<footer>© 2026 Abko Wijma · <a href="support/">Help</a> · <a href="privacy/">Privacy</a> · <a href="nl/" hreflang="nl">Nederlands</a></footer>
 </main>
+<!-- shared footer: scripts/site.swift --frame -->
+<footer class="site-footer"><div>
+  <h2>Other apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/chargers-site/en/" hreflang="en"><img src="https://abko.github.io/chargers-site/apple-touch-icon.png" alt="App icon of Available chargers" width="44" height="44" loading="lazy"><span><strong>Available chargers</strong>See live which EV charger in the Netherlands is free.</span></a></li>
+    <li><a href="https://abko.github.io/wristrider-site/" hreflang="en"><img src="https://abko.github.io/wristrider-site/apple-touch-icon.png" alt="App icon of Wrist Rider" width="44" height="44" loading="lazy"><span><strong>Wrist Rider</strong>Your GPX route on your wrist while mountain biking.</span></a></li>
+  </ul>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<!-- end of shared footer -->
 </body>
 </html>
